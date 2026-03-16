@@ -1,0 +1,9 @@
+/* Awards
+-----------------------------------------------------------------*/
+.award .top-item,
+.award .line-item {
+  padding: 15px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2); }
+
+.award .top-item {
+  border-color: rgba(255, 255, 255, 0.7); }
